@@ -31,13 +31,13 @@
 
     iframe {
       width: 100%;
-      border: none;
-      display: block;
-      /* Tinggi banner peringatan Google Apps Script adalah sekitar 44px - 46px.
-         Kita geser iframe ke atas sebesar 46px dan tambah tingginya sebesar 46px 
-         agar bagian bawah aplikasi tidak terpotong. */
+      /* Mengatur tinggi iframe agar tetap pas di layar */
+      height: calc(100% + 37px);
+      /* Dorong iframe ke atas untuk sembunyikan banner Google */
       margin-top: -37px;
-      height: calc(100vh + 37px);
+      /* Tambahkan padding-top agar isi aplikasi turun dan tidak terpotong */
+      padding-top: 37px; 
+      border: none;
     }
   </style>
 </head>
